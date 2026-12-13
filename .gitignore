@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.state/
+*.log
+*.tmp
+*.bak
+*~
+gpui-kit.d.ts
+patches-backup/
+mods/herdr-nvim/bin/herdr-nvim
+mods/herdr-nvim/bin/herdr-nvim.exe
+mods/herdr-nvim/gen/*/install.json
+mods/herdr-nvim/.cache/

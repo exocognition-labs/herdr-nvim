@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "home": "${HERDR_APP_HOME}",
+  "app_bin": "${HERDR_APP_BIN}",
+  "runtime": "${HERDR_NVIM_RUNTIME}",
+  "by": "herdr-nvim 1.4.0"
+}
